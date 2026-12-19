@@ -1,0 +1,6 @@
+{
+  "name": "Strike Force",
+  "description": "Isometric 3D naval battleship strategy game with dice-driven missile strikes, archipelago waters, and dynamic fleet placement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
